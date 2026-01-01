@@ -1,0 +1,14 @@
+realm:
+  name: dreamlink
+#  name: library-system
+server:
+  port: '8082'
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: https://keycloak.dl.calcey.com/realms/${realm.name}/protocol/openid-connect/certs
+#          jwk-set-uri: http://localhost:8080/realms/${realm.name}/protocol/openid-connect/certs
+
